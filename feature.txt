@@ -6,6 +6,6 @@ main feature
     5.play sound when got new message
     6.mute mode (vibration only)
     7.select menu or message with spring return switch
-    8.chat history on display
+    8.chat history on display   
     9.battery low notify
     10.

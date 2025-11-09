@@ -1,0 +1,15 @@
+esp32 s3 supermini
+    buying: https://shopee.co.th/Esp32-SuperMini-%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2-ESP32-C3-ESP32-S3-ESP32-C6-ESP32-H2-%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2-ESP32-%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%94%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2-WiFi-%E0%B8%9A%E0%B8%A5%E0%B8%B9%E0%B8%97%E0%B8%B9%E0%B8%98-i.341476548.28408907315
+    pinout: https://www.espboards.dev/esp32/esp32-s3-super-mini/
+
+RYLRxxx
+    RYLR998: https://th.aliexpress.com/item/1005008392147213.html?spm=a2g0o.cart.0.0.5efb379a4EEew7&mp=1&gatewayAdapt=glo2tha
+    RYLR993: https://www.amazon.com/RYLR993_lite-LoRaWAN%C2%AE-Proprietary-Transceiver-Evaluation/dp/B0B9XQ2822/ref=sr_1_1?sr=8-1
+
+E ink Diaplay 3.7"
+    buying: https://th.aliexpress.com/item/1005009712001279.html?spm=a2g0o.cart.0.0.3b6c379anu4FoL&mp=1&gatewayAdapt=glo2tha
+    docs: https://github.com/WeActStudio/WeActStudio.EpaperModule
+
+3 ways switch
+    buying: https://shopee.co.th/%E0%B8%AA%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%8A%E0%B9%8C%E0%B8%AB%E0%B8%B1%E0%B8%A7%E0%B8%AA%E0%B8%A7%E0%B8%B4%E0%B8%97%E0%B8%8A%E0%B9%8C-3-Way-10-%E0%B8%8A%E0%B8%B4%E0%B9%89%E0%B8%99-i.137614635.2289677997
+    
